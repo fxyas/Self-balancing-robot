@@ -9,13 +9,10 @@ A custom-built two-wheeled self-balancing robot built with ROS 2, Arduino/Microc
 ### 1. Final Self-Balancing Demonstration
 > Demonstrates dynamic equilibrium and disturbance rejection under closed-loop PID control.
 
-<!-- Option A: Embedded MP4 / GIF -->
 
 https://github.com/user-attachments/assets/432c1574-8d16-426b-85ed-5a25013e8017
 
 
-<!-- Option B: Clickable YouTube Thumbnail (if hosted on YouTube) -->
-<!-- [![Final Balancing](https://img.youtube.com/vi/YOUR_YOUTUBE_ID/0.jpg)](https://www.youtube.com/watch?v=YOUR_YOUTUBE_ID) -->
 
 ---
 
@@ -35,4 +32,3 @@ https://github.com/user-attachments/assets/e3f569e1-ff8d-4ebb-9ee9-21bd8b9f14dc
 
 ---
 
-## ⚙️ System Architecture & Workflow
